@@ -1,0 +1,4 @@
+/.env
+/.venv/
+/.venv-312/
+/logs/

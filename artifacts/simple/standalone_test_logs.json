@@ -1,0 +1,129 @@
+{
+    "model_info": {
+        "status": "success",
+        "model": "Linear Regression",
+        "version": "simple-1.0",
+        "target": "units_sold",
+        "features": [
+            "store_id",
+            "product_id",
+            "seasonality",
+            "inventory_level",
+            "price",
+            "discount",
+            "competitor_pricing",
+            "holiday_promotion",
+            "year",
+            "month",
+            "day_of_week",
+            "day_of_month",
+            "is_weekend"
+        ],
+        "required_inputs": [
+            "date",
+            "store_id",
+            "product_id",
+            "seasonality",
+            "inventory_level",
+            "price",
+            "discount",
+            "competitor_pricing",
+            "holiday_promotion"
+        ],
+        "test_metrics": {
+            "MAE": 68.75583438208119,
+            "RMSE": 87.79583989228071,
+            "R2": 0.33924781645563595
+        },
+        "known_stores": [
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005"
+        ],
+        "known_products": [
+            "P0001",
+            "P0002",
+            "P0003",
+            "P0004",
+            "P0005",
+            "P0006",
+            "P0007",
+            "P0008",
+            "P0009",
+            "P0010",
+            "P0011",
+            "P0012",
+            "P0013",
+            "P0014",
+            "P0015",
+            "P0016",
+            "P0017",
+            "P0018",
+            "P0019",
+            "P0020"
+        ],
+        "known_seasons": [
+            "Autumn",
+            "Spring",
+            "Summer",
+            "Winter"
+        ],
+        "limitations": "Synthetic dataset. Business inputs must be known before prediction. Promotion comparisons are not causal estimates."
+    },
+    "valid_prediction": {
+        "status": "success",
+        "tool": "sales_forecasting",
+        "model": "Linear Regression",
+        "model_version": "simple-1.0",
+        "date": "2023-09-14",
+        "store_id": "S001",
+        "product_id": "P0001",
+        "predicted_units_sold": 120.48,
+        "test_mae": 68.75583438208119,
+        "forecast_type": "conditional_daily_sales",
+        "note": "Prediction depends on supplied business inputs."
+    },
+    "invalid_discount": {
+        "status": "error",
+        "tool": "sales_forecasting",
+        "message": "Discount must be between 0 and 100"
+    },
+    "unknown_store": {
+        "status": "error",
+        "tool": "sales_forecasting",
+        "message": "Unknown store ID"
+    },
+    "negative_inventory": {
+        "status": "error",
+        "tool": "sales_forecasting",
+        "message": "Negative values are not allowed"
+    },
+    "invalid_promotion": {
+        "status": "error",
+        "tool": "sales_forecasting",
+        "message": "Promotion must be 0 or 1"
+    },
+    "promotion_comparison": {
+        "status": "success",
+        "tool": "promotion_comparison",
+        "date": "2023-09-14",
+        "store_id": "S001",
+        "product_id": "P0001",
+        "discount": 20.0,
+        "without_promotion": 120.75,
+        "with_promotion": 120.36,
+        "predicted_difference": -0.39,
+        "percentage_change": -0.32,
+        "note": "This is a prediction, not a causal effect."
+    },
+    "notebook_consistency": {
+        "status": "success",
+        "expected": 120.48315789127948,
+        "actual": 120.48
+    },
+    "json_serialization": {
+        "status": "success"
+    }
+}

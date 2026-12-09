@@ -1,0 +1,54 @@
+
+{
+    "tool": "sales_forecasting",
+    "target": "units_sold",
+    "forecast_horizon": "one day",
+    "inputs": {
+        "date": {
+            "type": "string",
+            "format": "YYYY-MM-DD"
+        },
+        "store_id": {
+            "type": "string"
+        },
+        "product_id": {
+            "type": "string"
+        },
+        "seasonality": {
+            "type": "string"
+        },
+        "inventory_level": {
+            "type": "number",
+            "minimum": 0
+        },
+        "price": {
+            "type": "number",
+            "minimum": 0
+        },
+        "discount": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+        },
+        "competitor_pricing": {
+            "type": "number",
+            "minimum": 0
+        },
+        "holiday_promotion": {
+            "type": "integer",
+            "allowed_values": [0, 1]
+        }
+    },
+    "output": {
+        "status": "success or error",
+        "predicted_units_sold": "number on success",
+        "message": "string on error"
+    },
+    "notes": [
+        "All inputs are required.",
+        "Use model metadata for supported identifiers.",
+        "Date features are generated automatically.",
+        "Business inputs must be known before prediction.",
+        "Missing inputs must not be invented."
+    ]
+}

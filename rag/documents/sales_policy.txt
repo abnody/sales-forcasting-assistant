@@ -1,0 +1,21 @@
+
+SYNTHETIC DATA - FOR TESTING ONLY
+
+Sales Policy
+
+1. Sales Forecasting:
+The sales team should review historical sales data
+before preparing monthly forecasts.
+
+2. Inventory Management:
+Stores should maintain sufficient inventory
+to meet expected customer demand.
+
+3. Sales Performance:
+Monthly sales performance should be compared
+with the forecasted sales targets.
+
+4. Reporting:
+Sales reports should include actual sales,
+forecasted sales, and performance differences.
+
