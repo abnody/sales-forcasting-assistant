@@ -356,10 +356,10 @@ See [docs/qa_report.md](docs/qa_report.md) for all findings, fixes and recommend
 
 | # | Role | Name |
 |---|---|---|
-| M1 | Data Engineer — dataset and preprocessing | *to be completed* |
-| M2 | Machine Learning Engineer — regression and prediction | *to be completed* |
-| M3 | Vector Database / RAG Engineer — ChromaDB and documents | *to be completed* |
-| M4 | Graph Database Engineer — Neo4j and Cypher | *to be completed* |
-| M5 | LLM & Tool Integration Engineer — tool contracts and prompts | *to be completed* |
-| M6 | LangGraph Engineer / Team Lead — workflow and integration | *to be completed* |
-| M7 | Application & QA Engineer — interface, testing and README | *to be completed* |
+| M1 | Data Engineer — dataset and preprocessing | Gwad |
+| M2 | Machine Learning Engineer — regression and prediction | Metwaly |
+| M3 | Vector Database / RAG Engineer — ChromaDB and documents | Arwa Fahim |
+| M4 | Graph Database Engineer — Neo4j and Cypher | Ahmed Ayman |
+| M5 | LLM & Tool Integration Engineer — tool contracts and prompts | Abnody |
+| M6 | LangGraph Engineer / Team Lead — workflow and integration | Ahmed Tamer |
+| M7 | Application & QA Engineer — interface, testing and README | Ibrahim Ahmed |
