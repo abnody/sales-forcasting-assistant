@@ -1,0 +1,37 @@
+# Data / ML
+# numpy 2.2.6 and scipy 1.15.3 publish no Python 3.14 wheels, so Python 3.14 uses the
+# versions the M7 QA run was executed with. Older Pythons keep the team's original pins.
+numpy==2.2.6; python_version < "3.14"
+numpy==2.3.3; python_version >= "3.14"
+pandas==2.3.3
+scipy==1.15.3; python_version < "3.14"
+scipy==1.17.1; python_version >= "3.14"
+# The saved model (artifacts/simple/sales_model.joblib) was pickled with scikit-learn 1.7.2.
+scikit-learn==1.7.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.10.9
+seaborn==0.13.2
+jupyter==1.1.1
+
+# Knowledge graph
+neo4j==6.4.1
+python-dotenv==1.2.4
+
+# RAG
+chromadb
+sentence-transformers
+pypdf
+
+# LLM + agent
+langgraph
+langchain-core>=1,<2
+pydantic>=2,<3
+langchain-openai>=1.8.8,<2
+langchain-ollama>=1,<2
+
+# Interface
+streamlit>=1.51,<2
+
+# Testing (M7)
+pytest>=8

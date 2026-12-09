@@ -1,0 +1,105 @@
+{
+  "ml_prediction": {
+    "questions": [
+      "Forecast daily units sold for product P0001 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 1."
+    ],
+    "messages": [
+      "face\nForecast daily units sold for product P0001 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 1.",
+      "smart_toy\n\nThe estimated daily units sold for product P0001 at store S001 on 2024-02-01 is 149 units.\n\nThis forecast is based on the following inputs:\n\nDate: 2024-02-01 (Winter season)\nInventory level: 300 units\nProduct price: $50\nDiscount: 10%\nCompetitor pricing: $55\nHoliday promotion: Yes (flag = 1)\n\nNote: The prediction uses a simple linear regression model (version 1.0) and has a test mean absolute error (MAE) of 68.76 units, indicating the model's accuracy margin. This estimate is conditional on the provided business inputs and should be interpreted as a probabilistic forecast.\n\nThis result is derived from the sales forecasting tool and is not based on any external policy or document.\n\nEstimated units sold\n\n149.09\n\nStore S001 · Product P0001 · 2024-02-01"
+    ],
+    "seconds": 19.6
+  },
+  "rag_search": {
+    "questions": [
+      "What should a monthly sales report include?"
+    ],
+    "messages": [
+      "face\nWhat should a monthly sales report include?",
+      "smart_toy\n\nA monthly sales report should include the following elements, based on the sales policy:\n\nActual Sales: The real sales figures recorded during the month.\nForecasted Sales: The expected sales based on historical data and market trends.\nPerformance Differences: A comparison between actual sales and forecasted sales to identify variances and potential issues.\n\nAdditionally, the sales team should review historical sales data before preparing forecasts, and stores should maintain sufficient inventory to meet customer demand.\n\nSource: sales_policy.txt, Page 1\n\nNote: The above content is synthetic data provided for testing purposes and does not represent actual policy documents.\n\nkeyboard_arrow_down\n\nsales_policy.txt · Page 1\n\nSYNTHETIC DATA - FOR TESTING ONLY Sales Policy 1. Sales Forecasting: The sales team should review historical sales data before preparing monthly forecasts. 2. Inventory Management: Stores should maintain sufficient inventory to meet expected customer demand. 3. Sales Performance: Monthly sales performance should be compared with the forecasted sales targets. 4. Reporting: Sales reports should include actual sales, forecasted sales, and performance differences."
+    ],
+    "seconds": 10.8
+  },
+  "graph_stores_for_product": {
+    "questions": [
+      "Which stores sold product P0001?"
+    ],
+    "messages": [
+      "face\nWhich stores sold product P0001?",
+      "smart_toy\n\nThe following stores sold product P0001, based on historical sales data:\n\nStore S001: 731 sales records, total units sold: 100,371\nStore S002: 731 sales records, total units sold: 105,999\nStore S003: 731 sales records, total units sold: 94,620\nStore S004: 731 sales records, total units sold: 101,270\nStore S005: 731 sales records, total units sold: 95,801\n\nEach store has 731 historical sales records for this product. This data reflects past performance and does not represent current or future sales.\n\nSource: Business Sales Knowledge Graph, Historical Sales Records\n\nHistorical sales by store · P0001"
+    ],
+    "seconds": 15.5
+  },
+  "graph_store_regions": {
+    "questions": [
+      "Which region does store S001 operate in?"
+    ],
+    "messages": [
+      "face\nWhich region does store S001 operate in?",
+      "smart_toy\n\nStore S001 operates in multiple regions: East, South, West, and North. The historical sales data shows the following distribution:\n\nEast: 3,675 sales records\nSouth: 3,663 sales records\nWest: 3,645 sales records\nNorth: 3,637 sales records\n\nThis indicates that the store has a presence across all four regions, with the highest activity in the East region.\n\nSource: Business Knowledge Graph - Store Regions (Query Result)\n\nSales records by region"
+    ],
+    "seconds": 11.4
+  },
+  "graph_promotion_stores": {
+    "questions": [
+      "Which stores participated in holiday promotions?"
+    ],
+    "messages": [
+      "face\nWhich stores participated in holiday promotions?",
+      "smart_toy\n\nThe following stores participated in holiday promotions, based on historical sales data:\n\nStore ID: S001 - 7,232 historical sales records\nStore ID: S002 - 7,313 historical sales records\nStore ID: S003 - 7,246 historical sales records\nStore ID: S004 - 7,266 historical sales records\nStore ID: S005 - 7,296 historical sales records\n\nEach store's participation is confirmed by the \"Holiday Promotion\" label in the data. The sales_count represents the number of historical sales records tied to these promotions.\n\nSource: Business Knowledge Graph - Promotion Stores Data\nPage: Not specified\n\nNote: This information is derived from historical records and reflects past participation, not current or future activity.\n\nStores with holiday-promotion sales records"
+    ],
+    "seconds": 15.0
+  },
+  "multi_tool": {
+    "questions": [
+      "Forecast daily units sold for product P0001 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 1. Also, according to the sales policy, what should a monthly sales report include?"
+    ],
+    "messages": [
+      "face\nForecast daily units sold for product P0001 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 1. Also, according to the sales policy, what should a monthly sales report include?",
+      "smart_toy\n\nDaily Sales Forecast Estimate\n\nStore: S001\nProduct: P0001\nDate: 2024-02-01\nSeason: Winter\nPredicted Units Sold: 149 (estimate)\n\nNote: This is a conditional daily sales forecast based on the provided inputs (inventory level, price, discount, competitor pricing, and holiday promotion). The model used is a Linear Regression (simple-1.0), with a test mean absolute error (MAE) of 68.76 units. This indicates the prediction has a margin of error, and actual sales may vary.\n\nMonthly Sales Report Guidelines (Based on Sales Policy)\n\nAccording to the sales policy document (sales_policy.txt, Page 1), a monthly sales report should include the following:\n\nActual Sales: The real sales figures recorded during the month.\nForecasted Sales: The projected sales based on historical trends and business inputs.\nPerformance Differences: A comparison between actual sales and forecasted sales to evaluate performance.\n\nNote: The content marked as \"SYNTHETIC DATA - FOR TESTING ONLY\" is test data and not derived from actual policy documents. The above guidelines are based on this synthetic content and may not reflect real policy.\n\nSource: sales_policy.txt, Page 1\n\nEstimated units sold\n\n149.09\n\nStore S001 · Product P0001 · 2024-02-01\n\nkeyboard_arrow_down\n\nsales_policy.txt · Page 1\n\nSYNTHETIC DATA - FOR TESTING ONLY Sales Policy 1. Sales Forecasting: The sales team should review historical sales data before preparing monthly forecasts. 2. Inventory Management: Stores should maintain sufficient inventory to meet expected customer demand. 3. Sales Performance: Monthly sales performance should be compared with the forecasted sales targets. 4. Reporting: Sales reports should include actual sales, forecasted sales, and performance differences."
+    ],
+    "seconds": 24.2
+  },
+  "missing_inputs_clarification": {
+    "questions": [
+      "Forecast sales for next week."
+    ],
+    "messages": [
+      "face\nForecast sales for next week.",
+      "smart_toy\n\nTo forecast sales for next week, I need specific details such as:\n\nThe date (e.g., a specific day in the upcoming week)\nStore ID (e.g., S001)\nProduct ID (e.g., P0001)\nSeasonality (e.g., Spring, Summer, Autumn, Winter)\nInventory level (in units)\nPrice (unit price)\nDiscount (as a percentage)\nCompetitor pricing (unit price)\nHoliday promotion flag (0 for no, 1 for yes)\n\nCould you provide these inputs so I can generate an accurate sales forecast?"
+    ],
+    "seconds": 8.3
+  },
+  "invalid_product_error": {
+    "questions": [
+      "Forecast units sold for product P0999 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 0."
+    ],
+    "messages": [
+      "face\nForecast units sold for product P0999 at store S001 on 2024-02-01. Season Winter, inventory 300, price 50, discount 10, competitor price 55, holiday promotion 0.",
+      "smart_toy\n\nThe product ID \"P0999\" is not recognized in the system. This may be due to a typo or the product not being available in the database.\n\nPlease verify the product ID and ensure it is correct. If you have additional details or need help, let me know!\n\nUnknown product ID"
+    ],
+    "seconds": 9.3
+  },
+  "chat_history": {
+    "questions": [
+      "What should a monthly sales report include?",
+      "Which of those items does the forecast tool help with?"
+    ],
+    "messages": [
+      "face\nWhat should a monthly sales report include?",
+      "smart_toy\n\nA monthly sales report should include the following elements, based on the sales policy:\n\nActual Sales: The real sales figures recorded during the month.\nForecasted Sales: The expected sales based on historical data and market trends.\nPerformance Differences: A comparison between actual sales and forecasted sales to identify variances and potential issues.\n\nAdditionally, the sales team should review historical sales data before preparing forecasts, and stores should maintain sufficient inventory to meet customer demand.\n\nSource: sales_policy.txt, Page 1\n\nNote: The above content is synthetic data provided for testing purposes and does not represent actual policy documents.\n\nkeyboard_arrow_down\n\nsales_policy.txt · Page 1\n\nSYNTHETIC DATA - FOR TESTING ONLY Sales Policy 1. Sales Forecasting: The sales team should review historical sales data before preparing monthly forecasts. 2. Inventory Management: Stores should maintain sufficient inventory to meet expected customer demand. 3. Sales Performance: Monthly sales performance should be compared with the forecasted sales targets. 4. Reporting: Sales reports should include actual sales, forecasted sales, and performance differences.",
+      "face\nWhich of those items does the forecast tool help with?",
+      "smart_toy\n\nThe forecast tool helps with forecasted sales in a monthly sales report.\n\nSpecifically, it estimates daily units sold for a product at a store based on inputs like price, discount, inventory level, seasonality, and competitor pricing. These daily estimates can be aggregated to generate a monthly forecast, which is then compared to actual sales to assess performance.\n\nThus, the forecast tool directly supports the \"forecasted sales\" component of the monthly sales report.\n\nSource: sales_policy.txt, Page 1\n\nNote: The above content is synthetic data provided for testing purposes and does not represent actual policy documents."
+    ],
+    "seconds": 18.9
+  },
+  "graph_database_unavailable": {
+    "questions": [
+      "Which stores sold product P0001?"
+    ],
+    "messages": [
+      "face\nWhich stores sold product P0001?",
+      "smart_toy\n\nI encountered a database error while trying to retrieve which stores sold product P0001. The system was unable to query the sales database. This might be due to a temporary issue or the data not being available in the current setup.\n\nCould you please confirm if there's a specific time frame or additional context (e.g., region or category) you'd like me to consider? Alternatively, if you have another product or store in mind, I can assist with that as well.\n\nUnable to query the configured sales database."
+    ],
+    "seconds": 13.1
+  }
+}
