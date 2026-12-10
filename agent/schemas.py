@@ -19,11 +19,7 @@ class PredictSalesInput(ToolInput):
     store_id: NonEmptyText = Field(description="Store ID, for example S001.")
     product_id: NonEmptyText = Field(description="Product ID, for example P0001.",
     pattern=r"^P\d{4}$")
-    # Literal (not Field(choices=...), which Pydantic ignores) so the allowed seasons are
-    # validated and published to the LLM as an enum in the tool schema.
-    seasonality: Literal["Spring", "Summer", "Autumn", "Winter"] = Field(
-        description="Season for the forecast date as used by the model."
-    )
+    seasonality: NonEmptyText = Field(description="Season for the forecast date as used by the model.", choices=seasons)
     inventory_level: float = Field(ge=0, description="Inventory level in units.")
     price: float = Field(ge=0, description="Unit price.")
     discount: float = Field(ge=0, le=100, description="Discount percentage from 0 to 100.")

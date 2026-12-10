@@ -72,4 +72,4 @@ Only load trusted model artifacts.
 
 ## Documentation
 
-Training code: `ml/train.py` and `notebooks/02_model_training.ipynb`. Saved metrics and metadata: `artifacts/simple/model_metrics.json` and `artifacts/simple/model_comparison.csv`.
+See `docs/ML_DOCUMENTATION.md` for the complete component documentation.
